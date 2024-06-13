@@ -10,9 +10,9 @@ dependsOn:
   open:
     - name: Alfresco
       optional: false
-      version: '4.2'
-      versionMax: Alfresco community 4.2
-      versionMin: Alfresco community 4.0
+      version: '5.2.7'
+      versionMax: Alfresco community 7.4.1
+      versionMin: Alfresco community 5.2.7
     - name: MySQL
       optional: false
       version: '5.5'
@@ -83,7 +83,7 @@ platforms:
   - web
 releaseDate: '2013-04-16'
 softwareType: standalone/web
-softwareVersion: '1.3'
+softwareVersion: '2.0'
 url: 'https://github.com/Consiglio-Regionale-della-Lombardia/GEA'
 usedBy:
   - Consiglio regionale della Lombardia

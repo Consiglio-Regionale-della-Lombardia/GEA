@@ -1,9 +1,0 @@
-<webscript>
-  <shortname>stralcio commissione</shortname>
-  <description>stralcio commissione</description>
-  <url>/crl/atto/esamecommissioni/stralcio</url>
-  <format default="json"/>
-  <authentication>user</authentication>
-  <transaction>required</transaction>
-  <family>CRL - Gestione Atti</family>
-</webscript>
