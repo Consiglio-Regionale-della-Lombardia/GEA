@@ -43,6 +43,11 @@ __Alfresco__ è un'applicazione Java di __Enterprise Content Management (ECM)__ 
 * File system
 * Database All'interno del ﬁle system Alfresco gestisce internamente tutti i ﬁle binari dei contenuti e tutti gli indici di ricerca.
 
+__Solr__ è un'applicazione Java di __Ricerca e Indicizzazione di contenuti__ basata su Lucene. Utlizza indici caricati su
+* File system
+* Memoria
+per poter effetuare le ricerche in modo molto veloce.
+
 __Gea__ pubblica inoltre, sul portale opendata di Regione Lombardia (www.dati.lombardia.it), le principali informazioni relative agli atti gestiti. Le pubblicazioni avvengono attraverso delle chiamate, effettuate direttamente in Alfresco utilizzando __Apache CXF__, a un webservice __SOAP__ messo a disposizione dal Consiglio regionale che si occupa di interfacciarsi con il portale opendata.
 
 __Apache CXF__ è un framework sviluppato e mantenuto dalla fondazione Apache. Il suo nome deriva dalla fusione di due progetti (Celtix e Xﬁre) e l’obiettivo è quello di fornire delle astrazioni e strumenti di sviluppo per esporre varie tipologie si servizi web.
@@ -86,17 +91,18 @@ Anche i metadati per i documenti CRL-documenti su moduli Share sono personalizza
 
 ## Requisiti minimi di sistema
 
- DB: MySQL 5.5 or PostgreSQL 9.0.4
- App Server: Tomcat 7.0.30
- JDK Version: 1.7.0 u7
- Sistemi operativi: Red Hat Enterprise Linux 6.4 x64, Sun Solaris 11.1 x64, Windows Server 2012 R2 x64, Windows Server 2008 R2 x64, Ubuntu 12.04 LTS x64, Suse 11.3 x64
+ DB: MySQL 5.7.17 or PostgreSQL 9.4.4
+ App Server: Tomcat 7.0.82
+ JDK Version: Oracle JRE 1.8.0_111
+ Sistemi operativi: Red Hat Enterprise Linux 7.2 x64, Oracle Solaris 11.3 x64, Windows Server 2016, Windows Server 2008 R2 x64, Ubuntu 16.04 LTS x64, SUSE 12.0 SP1 x64
+ SOLR 4 customizzato per Alfresco e distribuito BUNDLE con l'installer Alfresco.
 
  Hardware: minimo:
-  JVM RAM: 2 GB. La macchina deve avere al meno 6 GB di RAM.
-  Disco: 5 GB
+  JVM RAM: 6 GB. La macchina deve avere al meno 32 GB di RAM.
+  Disco: 15 GB
  Hardaware consigliato:
-  JVM RAM: 4 GB. RAM fisica nella macchina: 12 GB
-  Disco: 10GB
+  JVM RAM: 16 GB. RAM fisica nella macchina: 24 GB
+  Disco: 30GB
 
 ## Istruzioni per l'installazione
 

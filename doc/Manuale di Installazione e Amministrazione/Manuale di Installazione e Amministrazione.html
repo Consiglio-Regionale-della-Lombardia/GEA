@@ -1364,9 +1364,9 @@
   Per compilare, utilizzare : mvn clean install. Per far partire SDK: mvn install -Prun. Per il debug: mvndebug clean install -Prun. </span></p>
 
     <p class="c20"><span class="c1">Per configurare Alfresco occorre partire da una nuova istanza di Alfresco community
-            5.2.7 e di Apache Tomcat 7.0.37 ed eseguire i seguenti passi:</span></p>
+            5.2.7 e di Apache Tomcat 7.0.82 ed eseguire i seguenti passi:</span></p>
     <ul class="c19 lst-kix_list_3-0 start">
-        <li class="c4"><span class="c1">Estrarre gli archivi zip di Apache Tomcat 7.0.37 ed Alfresco Community
+        <li class="c4"><span class="c1">Estrarre gli archivi zip di Apache Tomcat 7.0.82 ed Alfresco Community
                 5.2.7.</span></li>
         <li class="c4"><span class="c1">Installare Apache Tomcat seguendo la procedura standard.</span></li>
         <li class="c4"><span class="c1">Creare la cartella shared/classes all&rsquo;interno della cartella
@@ -1473,10 +1473,59 @@
     <p class="c13"><span class="c10">repo.rmi.service.port=0</span></p>
     <p class="c13"><span class="c10">action.rmi.service.port=0</span></p>
     <p class="c13"><span class="c10">deployment.rmi.service.port=0</span></p>
+
+
+    <p class="c13"><span class="c10">### Solr indexing ###</span></p>
+    <p class="c13"><span class="c10">index.subsystem.name=solr4</span></p>
+    <p class="c13"><span class="c10">dir.keystore=${dir.root}/keystore</span></p>
+    <p class="c13"><span class="c10">solr.host=localhost</span></p>
+    <p class="c13"><span class="c10">solr.port.ssl=8443</span></p>
+
+    <p class="c13"><span class="c10">### Solr backup ###</span></p>
+    <p class="c13"><span class="c10">solr.backup.alfresco.numberToKeep=1</span></p>
+    <p class="c13"><span class="c10">solr.backup.archive.numberToKeep=1</span></p>
     <p class="c8"><span class="c10"></span></p>
     <p class="c13"><span
             class="c10">protocols.rootPath=/${spaces.company_home.childname}/${spaces.sites.childname}</span></p>
     <p class="c18 c20"><span class="c1"></span></p>
+    <ul class="c19 lst-kix_list_3-0">
+        <li class="c4"><span class="c1">Verificare che nei file di impostazioni di SOLR per i due core (Collection) <div class="">
+
+        </div>di Alfresco, solrcore.properties si trovano queste proprietà:</span>
+        </li>
+    </ul>
+
+    <p class="c13"><span class="c10">### Solr backup ###</span></p>
+    <p class="c13"><span class="c10">data.dir.root=/alf_data/solr4/index</span></p>
+    <p class="c13"><span class="c10">data.dir.store=archive/SpacesStore</span></p>
+    <p class="c13"><span class="c10">enable.alfresco.tracking=true</span></p>
+
+    <p class="c13"><span class="c10">#</span></p>
+    <p class="c13"><span class="c10"># Alfresco version</span></p>
+    <p class="c13"><span class="c10">#</span></p>
+    <p class="c13"><span class="c10">alfresco.version=5.2.0 (r@scm-revision@-b@build-number@)</span></p>
+
+
+    <p class="c13"><span class="c10">#</span></p>
+    <p class="c13"><span class="c10"># Properties loaded during alfresco tracking</span></p>
+    <p class="c13"><span class="c10">#</span></p>
+
+    <p class="c13"><span class="c10">alfresco.host=localhost</span></p>
+    <p class="c13"><span class="c10">alfresco.port=8082</span></p>
+    <p class="c13"><span class="c10">alfresco.port.ssl=8443</span></p>
+    <p class="c13"><span class="c10">alfresco.baseUrl=/alfresco</span></p>
+    <p class="c13"><span class="c10">alfresco.secureComms=https</span></p>
+
+<p class="c13"><span class="c10"># ssl</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.keystore.type=JCEKS</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.keystore.provider=</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.keystore.location=ssl.repo.client.keystore</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.keystore.passwordFileLocation=ssl-keystore-passwords.properties</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.truststore.type=JCEKS</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.truststore.provider=</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.truststore.location=ssl.repo.client.truststore</span></p>
+<p class="c13"><span class="c10">alfresco.encryption.ssl.truststore.passwordFileLocation=ssl-truststore-passwords.properties</span></p>
+
     <ul class="c19 lst-kix_list_3-0">
         <li class="c4"><span class="c1">Installare il modulo AMP &ldquo;crl_gestione_atti_alfresco-1.0.x.amp&rdquo;
                 utilizzando l&rsquo;apposito tool fornito nella distribuzione di alfresco (alfresco-mmt.jar):</span>
@@ -1486,7 +1535,7 @@
             tomcat/webapps/alfresco.war -verbose &ndash;force</span></p>
     <p class="c20 c18"><span class="c1"></span></p>
     <p class="c20"><span class="c1">Per avviare o fermare l&rsquo;istanza Alfresco usare i comandi della console dei
-            servizi (Services) di windows server (servizio Alfresco 4.2):</span></p>
+            servizi (Services) di windows server (servizio Alfresco 5.2.7s):</span></p>
     <p class="c20 c18"><span class="c1"></span></p>
     <p class="c42"><span
             style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 519.20px; height: 381.47px;"><img
