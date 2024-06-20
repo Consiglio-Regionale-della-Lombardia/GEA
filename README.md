@@ -98,10 +98,10 @@ Anche i metadati per i documenti CRL-documenti su moduli Share sono personalizza
  SOLR 4 customizzato per Alfresco e distribuito BUNDLE con l'installer Alfresco.
 
  Hardware: minimo:
-  JVM RAM: 6 GB. La macchina deve avere al meno 32 GB di RAM.
+  JVM RAM: 6 GB. La macchina deve avere al meno 12 GB di RAM.
   Disco: 15 GB
  Hardaware consigliato:
-  JVM RAM: 16 GB. RAM fisica nella macchina: 24 GB
+  JVM RAM: 16 GB. RAM fisica nella macchina: 32 GB
   Disco: 30GB
 
 ## Istruzioni per l'installazione
