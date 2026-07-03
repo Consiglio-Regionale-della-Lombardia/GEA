@@ -1,0 +1,8 @@
+<webscript>
+  <shortname>Direct Download</shortname>
+  <description>Streams a node's primary content inline, replicating the legacy /alfresco/d/d/ endpoint removed in ACS 7.4+.</description>
+  <url>/crl/d/d/{store_type}/{store_id}/{node_id}/{filename}</url>
+  <authentication>user</authentication>
+  <transaction allow="readonly">required</transaction>
+  <family>CRL - Gestione Atti</family>
+</webscript>

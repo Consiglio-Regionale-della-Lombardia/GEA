@@ -1,0 +1,14 @@
+.classpath
+.project
+.settings
+target
+.idea
+alf_data_jetty
+*.log*
+gestione_atti_alfresco/src/main/java/com/sourcesense/crl/webservice
+all-in-one/crl_gestione_atti/crl_gestione_atti_alfresco/src/main/java/com/sourcesense/crl/webservice
+all-in-one/crl_gestione_atti/alf_data_dev
+/.metadata
+.DS_Store
+**/alf_data_dev*
+.vscode

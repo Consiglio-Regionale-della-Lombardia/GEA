@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+          http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+
+    <bean id="SearchUtil" class="com.sourcesense.crl.util.SearchUtil"> 
+        <property name="searchService">
+            <ref bean="SearchService" />
+        </property>
+    </bean>
+
+    <bean id="attoUtil" class="com.sourcesense.crl.util.AttoUtil"> 
+        <property name="searchService">
+            <ref bean="SearchService" />
+        </property>
+        <property name="nodeService">
+            <ref bean="NodeService" />
+        </property>
+    </bean> 
+</beans>
+
