@@ -53,7 +53,7 @@ Le potenzialitá del framework si possono riassumere nelle seguenti:
 * Alte performance
 * Alta modularitá dei suoi componenti (che rende possibile esporre servizi standalone o su servlet container)
 
-![alt](stack.png)
+![alt](stack.jpg)
 
 __MODULO crl_web__
 
